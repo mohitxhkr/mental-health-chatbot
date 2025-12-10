@@ -5,7 +5,11 @@
 ![LangChain](https://img.shields.io/badge/LangChain-0.2.16-green)
 ![License](https://img.shields.io/badge/License-MIT-purple)
 
-A compassionate, AI-powered mental health assistant designed to provide supportive and context-aware responses. Built using **Retrieval-Augmented Generation (RAG)**, this application combines the conversational capabilities of LLMs with a curated knowledge base of mental health documents.
+A compassionate, AI-powered mental health assistant
+
+#UI - <img width="1911" height="895" alt="Screenshot 2025-12-10 182514" src="https://github.com/user-attachments/assets/8e56b0fa-77cb-459c-b201-efeda838c3c8" />
+
+Designed to provide supportive and context-aware responses. Built using **Retrieval-Augmented Generation (RAG)**, this application combines the conversational capabilities of LLMs with a curated knowledge base of mental health documents.
 
 ## ✨ Key Features
 -   **🤖 RAG Architecture**: Accurately answers questions by retrieving context from local PDF documents (e.g., mental health guides, articles).
