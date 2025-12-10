@@ -1,0 +1,31 @@
+# Web app framework
+streamlit
+
+# Core LangChain packages
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-text-splitters==0.2.4
+langchain-openai==0.1.23
+langchain-core==0.2.38
+
+# FAISS vector store
+faiss-cpu
+
+# Embeddings and transformer models
+sentence-transformers
+
+# PDF parsing
+pypdf
+
+# Environment variable management
+python-dotenv
+
+# Ollama integration
+
+
+# Utilities
+tqdm
+numpy
+
+# OpenAI integration
+openai
